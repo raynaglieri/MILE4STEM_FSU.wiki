@@ -1,4 +1,5 @@
 ## SCRIPTS BY SHAPE: 
+### NOTE: All Objects are invisible by default.
 1. Circle = NPC to NPC communication handler
 2. Semi-circle = Lab intro pop-ups
 3. Torus = Command pass-through 
@@ -6,8 +7,6 @@
 5. Square = Auto facilitator 
 
 ## SCRIPTS BY LOCATION: 
-
-### NOTE: All Objects are invisible by default. 
 
 1. PHYSICS LAB: All are located in the center of room, on the floor. The script to start the lab is located in the front of the lab and is the first computer monitor on the left. 
 
